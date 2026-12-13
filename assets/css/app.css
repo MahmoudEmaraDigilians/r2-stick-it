@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    background-image: url('../images/bg-lg-3.jpg');
+    background-size: cover;
+}
+
+#logo {
+    width: 15%; 
+    display: block;
+    margin: auto;
+}
+
+h1 {
+    font-family: 'Lobster Two', sans-serif; 
+    text-align: center; 
+    font-size: 8em;
+    margin: 0;
+    color: #A270F4;
+}
+
+.notes-container {
+    display: flex; 
+    justify-content: space-around; 
+    flex-wrap: wrap; 
+    gap: 10px;
+    padding: 10px 20px;
+    margin: 20px 0;
+}
+
+.note-box {
+    padding: 10px; 
+    border-width: 2px; 
+    border-color: rgb(79, 1, 86); 
+    border-style: double; 
+    border-radius: 10px 0px 30px; 
+    width: 22%;
+}
+
+.note-box > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.note-title {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #A270F4;
+    margin: 10px 0;
+}
+
+.note-desc {
+    margin-top: 5px; 
+    margin-bottom: 8px; 
+    background-image: url('../images/bg-sm.png');
+    background-repeat: no-repeat; 
+    background-size: 10px; 
+    background-position: top right;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.note-date {
+    text-align: right; 
+    font-style: italic; 
+    text-decoration: solid underline #A270F4;
+    margin: 10px 0;
+    color: #fcd826;
+}
+
+footer {
+    background-color: rgb(79, 1, 86);
+    text-align: center;
+    padding: 10px 0;
+}
+
+#copyright-text {
+    color: white;
+}
+
+footer a {
+    color: orange;
+}
+
+
+/* Direct & Indirecy Child */
+/*
+#test-conbinator h1 {
+    color: red;
+}
+*/
+
+/* Direct Child ONLY */
+/*
+#test-conbinator > h1 {
+    color: red;
+}
+*/
+/*
+#test-div h2:nth-child(4) {
+    color: red;
+}
+*/
+/* 
+#test-div h2:nth-of-type(2) {
+    color: red;
+}
+*/
+/*
+nav {
+    margin: 20px auto;
+    text-align: center;
+}
+
+nav a {
+    color: purple;
+    border: 2px solid purple;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: white;
+    background-color: purple;
+}
+
+form input {
+    display: block;
+    margin-top: 20px;
+    width: 400px;
+    height: 30px;
+}
+
+form input:focus {
+    background-color: yellow;
+}
+*/

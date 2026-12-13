@@ -4,18 +4,174 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stick IT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
     <header>
-        <img style="width: 15%; display: block; margin: auto;" src="assets/images/logo.svg">
-        <h1 style="text-align: center; font-size: 4em; font-family: Arial, Helvetica, sans-serif">Stick IT</h1>
+        <img id="logo" src="assets/images/logo.svg">
+        <h1>Stick IT</h1>
     </header>
     <main>
-        <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px;">
-            <section style="padding: 10px; border-width: 2px; border-color: rgb(14, 89, 251); border-style: double; border-radius: 10px 0px 30px; width: 20%;">
-                <h2>Note Title</h2>
-                <p style="margin-top: 5px; margin-bottom: 8px; background-image: url('assets/images/bg-sm.png'); background-repeat: no-repeat; background-size: 10px; background-position: top right;">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. </p>
-                <p style="text-align: right; font-style: italic; text-decoration: solid underline lightgreen;">Created: Sat 12th Dec, 2026</p>
+        <div class="notes-container">
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
+            </section>
+            <section class="note-box">
+                <div>
+                    <section>
+                        <h2 class="note-title">Note Title</h2>
+                    </section>
+                    <section>
+                        <i class="fa-solid fa-pen-to-square fa-lg" style="color: rgb(116, 192, 252);"></i>
+                        <i class="fa-solid fa-trash fa-lg" style="color: rgb(241, 66, 97);"></i>
+                    </section>
+                </div>
+                <p class="note-desc">Note Description Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur dicta et ipsam ratione. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam magnam, rem fugiat repellendus maiores consectetur commodi non. Ut, tempore, quis sequi alias beatae reprehenderit, optio rerum laborum consequatur repellat repellendus?</p>
+                <p class="note-date">Created: Sat 12th Dec, 2026</p>
             </section>
         </div>
 
@@ -45,11 +201,53 @@
 -->
 
     </main>
-    <footer style="background-color: aqua;">
-        <p>
+    <footer>
+        <p id="copyright-text">
             Copyright 2026 &copy;. All Rights Reserved to 
             <a style="text-decoration: none;" href="#">Stick IT</a>
         </p>
     </footer>
+
+    
+    <!-- 
+    <div id="test-conbinator">
+        <h1>Hello</h1>
+        <section>
+            <h1>Hello</h1>
+        </section>
+    </div>
+    -->
+<!--
+    <div id="test-div">
+        <p>This is a Paragraph</p>
+        <p>This is a Paragraph</p>
+        <p>This is a Paragraph</p>
+        <h2>Hello Everyone</h2>
+        <p>This is a Paragraph</p>
+        <p>This is a Paragraph</p>
+        <p>This is a Paragraph</p>
+        <h2>Hello Everyone</h2>
+        <p>This is a Paragraph</p>
+        <p>This is a Paragraph</p>
+        <p>This is a Paragraph</p>
+        <h2>Hello Everyone</h2>
+        <p>This is a Paragraph</p>
+    </div>
+-->
+
+<!--
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Services</a>
+    </nav>
+    <form>
+        <input type="text">
+        <input type="text">
+        <input type="text">
+        <input type="text">
+    </form>
+-->
 </body>
 </html>
