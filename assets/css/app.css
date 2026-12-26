@@ -5,7 +5,8 @@
 }
 
 body {
-    background-image: url('../images/bg-lg-3.jpg');
+    /* background-image: url('../images/bg-lg-3.jpg'); */
+    background-color: #d6b28c;
     background-size: cover;
 }
 
@@ -21,6 +22,50 @@ h1 {
     font-size: 8em;
     margin: 0;
     color: #A270F4;
+}
+
+#new-note {
+    padding: 20px;
+}
+
+#new-note button {
+    display: block;
+    padding: 20px 40px;
+    border-radius: 10px;
+    border: 2px solid #A270F4;
+    color: #A270F4;
+    background-color: transparent;
+    font-weight: bold;
+    font-size: 1.2em;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#new-note button:hover {
+    color: white;
+    background-color: #A270F4;
+}
+
+#new-note form {
+    width: 100%;
+    display: none;
+}
+
+#new-note form input, #new-note form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1.2em;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+#new-note form input {
+    height: 35px;
+}
+
+#new-note form textarea {
+    height: 200px;
 }
 
 .notes-container {
@@ -47,10 +92,18 @@ h1 {
     align-items: center;
 }
 
+.note-box > div section:first-child {
+    width: 80%;
+}
+
 .note-title {
     font-family: Arial, Helvetica, sans-serif;
-    color: #A270F4;
+    color: #651c24;
     margin: 10px 0;
+}
+
+.note-box > div section i {
+    cursor: pointer;
 }
 
 .note-desc {
@@ -61,7 +114,7 @@ h1 {
     background-size: 10px; 
     background-position: top right;
     font-family: Arial, Helvetica, sans-serif;
-    color: white;
+    color: #a72d32;
 }
 
 .note-date {
@@ -69,7 +122,7 @@ h1 {
     font-style: italic; 
     text-decoration: solid underline #A270F4;
     margin: 10px 0;
-    color: #fcd826;
+    color: #c87854;
 }
 
 footer {
