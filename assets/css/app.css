@@ -46,6 +46,16 @@ h1 {
     background-color: #A270F4;
 }
 
+#error-msg {
+    background-color: rgb(248, 44, 44);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    font-size: 1.1em;
+    display: none;
+}
+
 #new-note form {
     width: 100%;
     display: none;
@@ -123,6 +133,28 @@ h1 {
     text-decoration: solid underline #A270F4;
     margin: 10px 0;
     color: #c87854;
+}
+
+.note-title-edit {
+    width: 100%;
+    padding: 10px;
+    display: none;
+    margin-bottom: 10px;
+}
+
+.note-desc-edit {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    height: 100px;
+    display: none;
+}
+
+.note-edit-button {
+    display: none;
+    padding: 10px 20px;
+    margin: 10px 0;
+    cursor: pointer;
 }
 
 footer {

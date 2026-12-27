@@ -16,10 +16,11 @@
         <h1>Stick IT</h1>
     </header>
     <main>
-        <div id="new-note">
+        <div id="new-note">            
             <button type="button" onclick="displayAddNote()">Add Note</button>
             <form>
-                <input type="text" id="note-title">
+                <p id="error-msg">Couldn't Save the Note. Please try again.</p>
+                <input id="note-title" type="text">
                 <textarea id="note-description"></textarea>
                 <button type="button" onclick="saveNote()">Save Note</button>
             </form>
